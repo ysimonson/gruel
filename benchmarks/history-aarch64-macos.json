@@ -3,765 +3,6 @@
   "runs": [
     {
       "version": 2,
-      "timestamp": "2026-10-30T19:36:35Z",
-      "commit": "d326ebc5",
-      "build_mode": "release",
-      "host": {
-        "os": "darwin",
-        "arch": "arm64"
-      },
-      "iterations": 5,
-      "benchmarks": [
-        {
-          "name": "many_functions@O0",
-          "iterations": 5,
-          "mean_ms": 311.012,
-          "std_ms": 161.639935,
-          "passes": {
-            "parse_cached": {
-              "mean_ms": 9.62
-            },
-            "merge_symbols": {
-              "mean_ms": 1.046
-            },
-            "parse": {
-              "mean_ms": 27.599
-            },
-            "astgen": {
-              "mean_ms": 0.515
-            },
-            "sema": {
-              "mean_ms": 12.701
-            },
-            "cfg_construction": {
-              "mean_ms": 1.125
-            },
-            "linker": {
-              "mean_ms": 77.6
-            },
-            "compile": {
-              "mean_ms": 190.968
-            }
-          },
-          "opt_level": "O0",
-          "cold_ms": 633.3539179999999,
-          "hot_ms": 230.426,
-          "hot_std_ms": 13.757857,
-          "hot_iterations": 4,
-          "source_metrics": {
-            "bytes": 70112,
-            "lines": 2120,
-            "tokens": 25820
-          },
-          "peak_memory_bytes": 56662425,
-          "binary_size_bytes": 122720,
-          "runtime_ms": 25.486,
-          "runtime_std_ms": 2.698642
-        },
-        {
-          "name": "many_functions@O3",
-          "iterations": 5,
-          "mean_ms": 530.209,
-          "std_ms": 74.597425,
-          "passes": {
-            "parse_cached": {
-              "mean_ms": 10.627
-            },
-            "merge_symbols": {
-              "mean_ms": 0.973
-            },
-            "parse": {
-              "mean_ms": 29.081
-            },
-            "astgen": {
-              "mean_ms": 0.629
-            },
-            "sema": {
-              "mean_ms": 13.684
-            },
-            "cfg_construction": {
-              "mean_ms": 1.103
-            },
-            "linker": {
-              "mean_ms": 68.675
-            },
-            "compile": {
-              "mean_ms": 416.385
-            }
-          },
-          "opt_level": "O3",
-          "cold_ms": 666.8267490000001,
-          "hot_ms": 496.055,
-          "hot_std_ms": 33.517015,
-          "hot_iterations": 4,
-          "source_metrics": {
-            "bytes": 70112,
-            "lines": 2120,
-            "tokens": 25820
-          },
-          "peak_memory_bytes": 96619724,
-          "binary_size_bytes": 88944,
-          "runtime_ms": 22.364,
-          "runtime_std_ms": 0.766549
-        },
-        {
-          "name": "deep_nesting@O0",
-          "iterations": 5,
-          "mean_ms": 282.546,
-          "std_ms": 93.651737,
-          "passes": {
-            "parse_cached": {
-              "mean_ms": 13.703
-            },
-            "merge_symbols": {
-              "mean_ms": 2.031
-            },
-            "parse": {
-              "mean_ms": 29.599
-            },
-            "astgen": {
-              "mean_ms": 1.02
-            },
-            "sema": {
-              "mean_ms": 6.641
-            },
-            "cfg_construction": {
-              "mean_ms": 1.311
-            },
-            "linker": {
-              "mean_ms": 68.568
-            },
-            "compile": {
-              "mean_ms": 164.987
-            }
-          },
-          "opt_level": "O0",
-          "cold_ms": 460.989041,
-          "hot_ms": 237.936,
-          "hot_std_ms": 31.824746,
-          "hot_iterations": 4,
-          "source_metrics": {
-            "bytes": 882648,
-            "lines": 12198,
-            "tokens": 41208
-          },
-          "peak_memory_bytes": 63684608,
-          "binary_size_bytes": 160416,
-          "runtime_ms": 31.585,
-          "runtime_std_ms": 12.417543
-        },
-        {
-          "name": "deep_nesting@O3",
-          "iterations": 5,
-          "mean_ms": 593.82,
-          "std_ms": 125.631364,
-          "passes": {
-            "parse_cached": {
-              "mean_ms": 12.749
-            },
-            "merge_symbols": {
-              "mean_ms": 2.062
-            },
-            "parse": {
-              "mean_ms": 29.051
-            },
-            "astgen": {
-              "mean_ms": 1.038
-            },
-            "sema": {
-              "mean_ms": 6.235
-            },
-            "cfg_construction": {
-              "mean_ms": 1.863
-            },
-            "linker": {
-              "mean_ms": 110.018
-            },
-            "compile": {
-              "mean_ms": 435.792
-            }
-          },
-          "opt_level": "O3",
-          "cold_ms": 618.718917,
-          "hot_ms": 587.595,
-          "hot_std_ms": 139.768809,
-          "hot_iterations": 4,
-          "source_metrics": {
-            "bytes": 882648,
-            "lines": 12198,
-            "tokens": 41208
-          },
-          "peak_memory_bytes": 78793932,
-          "binary_size_bytes": 78160,
-          "runtime_ms": 32.208,
-          "runtime_std_ms": 4.724914
-        },
-        {
-          "name": "large_structs@O0",
-          "iterations": 5,
-          "mean_ms": 305.332,
-          "std_ms": 120.040406,
-          "passes": {
-            "parse_cached": {
-              "mean_ms": 12.388
-            },
-            "merge_symbols": {
-              "mean_ms": 1.947
-            },
-            "parse": {
-              "mean_ms": 27.289
-            },
-            "astgen": {
-              "mean_ms": 0.963
-            },
-            "sema": {
-              "mean_ms": 26.536
-            },
-            "cfg_construction": {
-              "mean_ms": 1.615
-            },
-            "linker": {
-              "mean_ms": 66.7
-            },
-            "compile": {
-              "mean_ms": 189.123
-            }
-          },
-          "opt_level": "O0",
-          "cold_ms": 543.426458,
-          "hot_ms": 245.808,
-          "hot_std_ms": 17.230031,
-          "hot_iterations": 4,
-          "source_metrics": {
-            "bytes": 122938,
-            "lines": 2187,
-            "tokens": 55458
-          },
-          "peak_memory_bytes": 61885644,
-          "binary_size_bytes": 163808,
-          "runtime_ms": 24.65,
-          "runtime_std_ms": 1.86695
-        },
-        {
-          "name": "large_structs@O3",
-          "iterations": 5,
-          "mean_ms": 495.851,
-          "std_ms": 68.071166,
-          "passes": {
-            "parse_cached": {
-              "mean_ms": 8.396
-            },
-            "merge_symbols": {
-              "mean_ms": 1.65
-            },
-            "parse": {
-              "mean_ms": 23.433
-            },
-            "astgen": {
-              "mean_ms": 0.925
-            },
-            "sema": {
-              "mean_ms": 19.175
-            },
-            "cfg_construction": {
-              "mean_ms": 1.792
-            },
-            "linker": {
-              "mean_ms": 85.738
-            },
-            "compile": {
-              "mean_ms": 370.083
-            }
-          },
-          "opt_level": "O3",
-          "cold_ms": 614.113793,
-          "hot_ms": 466.285,
-          "hot_std_ms": 37.702672,
-          "hot_iterations": 4,
-          "source_metrics": {
-            "bytes": 122938,
-            "lines": 2187,
-            "tokens": 55458
-          },
-          "peak_memory_bytes": 92353331,
-          "binary_size_bytes": 80928,
-          "runtime_ms": 38.871,
-          "runtime_std_ms": 8.501877
-        },
-        {
-          "name": "arithmetic_heavy@O0",
-          "iterations": 5,
-          "mean_ms": 511.533,
-          "std_ms": 144.670143,
-          "passes": {
-            "parse_cached": {
-              "mean_ms": 16.78
-            },
-            "merge_symbols": {
-              "mean_ms": 4.62
-            },
-            "parse": {
-              "mean_ms": 36.373
-            },
-            "astgen": {
-              "mean_ms": 3.126
-            },
-            "sema": {
-              "mean_ms": 14.583
-            },
-            "cfg_construction": {
-              "mean_ms": 8.711
-            },
-            "linker": {
-              "mean_ms": 103.109
-            },
-            "compile": {
-              "mean_ms": 335.898
-            }
-          },
-          "opt_level": "O0",
-          "cold_ms": 774.548377,
-          "hot_ms": 445.779,
-          "hot_std_ms": 67.409008,
-          "hot_iterations": 4,
-          "source_metrics": {
-            "bytes": 178615,
-            "lines": 5312,
-            "tokens": 65568
-          },
-          "peak_memory_bytes": 85206630,
-          "binary_size_bytes": 245984,
-          "runtime_ms": 55.955,
-          "runtime_std_ms": 40.784407
-        },
-        {
-          "name": "arithmetic_heavy@O3",
-          "iterations": 5,
-          "mean_ms": 860.267,
-          "std_ms": 251.11803,
-          "passes": {
-            "parse_cached": {
-              "mean_ms": 23.947
-            },
-            "merge_symbols": {
-              "mean_ms": 6.55
-            },
-            "parse": {
-              "mean_ms": 47.055
-            },
-            "astgen": {
-              "mean_ms": 4.252
-            },
-            "sema": {
-              "mean_ms": 26.394
-            },
-            "cfg_construction": {
-              "mean_ms": 4.082
-            },
-            "linker": {
-              "mean_ms": 74.64
-            },
-            "compile": {
-              "mean_ms": 694.463
-            }
-          },
-          "opt_level": "O3",
-          "cold_ms": 1351.239125,
-          "hot_ms": 737.525,
-          "hot_std_ms": 59.129827,
-          "hot_iterations": 4,
-          "source_metrics": {
-            "bytes": 178615,
-            "lines": 5312,
-            "tokens": 65568
-          },
-          "peak_memory_bytes": 101721702,
-          "binary_size_bytes": 98064,
-          "runtime_ms": 33.445,
-          "runtime_std_ms": 8.838318
-        },
-        {
-          "name": "control_flow@O0",
-          "iterations": 5,
-          "mean_ms": 308.324,
-          "std_ms": 77.658795,
-          "passes": {
-            "parse_cached": {
-              "mean_ms": 11.591
-            },
-            "merge_symbols": {
-              "mean_ms": 2.039
-            },
-            "parse": {
-              "mean_ms": 26.907
-            },
-            "astgen": {
-              "mean_ms": 0.814
-            },
-            "sema": {
-              "mean_ms": 16.829
-            },
-            "cfg_construction": {
-              "mean_ms": 1.735
-            },
-            "linker": {
-              "mean_ms": 63.223
-            },
-            "compile": {
-              "mean_ms": 198.649
-            }
-          },
-          "opt_level": "O0",
-          "cold_ms": 460.790374,
-          "hot_ms": 270.208,
-          "hot_std_ms": 16.561856,
-          "hot_iterations": 4,
-          "source_metrics": {
-            "bytes": 201693,
-            "lines": 10678,
-            "tokens": 47108
-          },
-          "peak_memory_bytes": 68442521,
-          "binary_size_bytes": 253472,
-          "runtime_ms": 34.664,
-          "runtime_std_ms": 13.68925
-        },
-        {
-          "name": "control_flow@O3",
-          "iterations": 5,
-          "mean_ms": 1269.557,
-          "std_ms": 179.341926,
-          "passes": {
-            "parse_cached": {
-              "mean_ms": 14.873
-            },
-            "merge_symbols": {
-              "mean_ms": 2.428
-            },
-            "parse": {
-              "mean_ms": 34.676
-            },
-            "astgen": {
-              "mean_ms": 1.196
-            },
-            "sema": {
-              "mean_ms": 20.655
-            },
-            "cfg_construction": {
-              "mean_ms": 2.319
-            },
-            "linker": {
-              "mean_ms": 91.582
-            },
-            "compile": {
-              "mean_ms": 1118.352
-            }
-          },
-          "opt_level": "O3",
-          "cold_ms": 1415.993166,
-          "hot_ms": 1232.948,
-          "hot_std_ms": 183.039183,
-          "hot_iterations": 4,
-          "source_metrics": {
-            "bytes": 201693,
-            "lines": 10678,
-            "tokens": 47108
-          },
-          "peak_memory_bytes": 103887667,
-          "binary_size_bytes": 121792,
-          "runtime_ms": 26.139,
-          "runtime_std_ms": 2.6313
-        },
-        {
-          "name": "array_heavy@O0",
-          "iterations": 5,
-          "mean_ms": 465.552,
-          "std_ms": 179.583575,
-          "passes": {
-            "parse_cached": {
-              "mean_ms": 18.186
-            },
-            "merge_symbols": {
-              "mean_ms": 2.91
-            },
-            "parse": {
-              "mean_ms": 35.621
-            },
-            "astgen": {
-              "mean_ms": 1.793
-            },
-            "sema": {
-              "mean_ms": 13.022
-            },
-            "cfg_construction": {
-              "mean_ms": 1.233
-            },
-            "linker": {
-              "mean_ms": 67.582
-            },
-            "compile": {
-              "mean_ms": 335.622
-            }
-          },
-          "opt_level": "O0",
-          "cold_ms": 819.2927490000001,
-          "hot_ms": 377.117,
-          "hot_std_ms": 34.77079,
-          "hot_iterations": 4,
-          "source_metrics": {
-            "bytes": 172571,
-            "lines": 6185,
-            "tokens": 63862
-          },
-          "peak_memory_bytes": 84521779,
-          "binary_size_bytes": 359584,
-          "runtime_ms": 25.245,
-          "runtime_std_ms": 2.89297
-        },
-        {
-          "name": "array_heavy@O3",
-          "iterations": 5,
-          "mean_ms": 379.451,
-          "std_ms": 85.007503,
-          "passes": {
-            "parse_cached": {
-              "mean_ms": 12.137
-            },
-            "merge_symbols": {
-              "mean_ms": 2.641
-            },
-            "parse": {
-              "mean_ms": 27.642
-            },
-            "astgen": {
-              "mean_ms": 1.729
-            },
-            "sema": {
-              "mean_ms": 13.319
-            },
-            "cfg_construction": {
-              "mean_ms": 1.033
-            },
-            "linker": {
-              "mean_ms": 57.893
-            },
-            "compile": {
-              "mean_ms": 273.713
-            }
-          },
-          "opt_level": "O3",
-          "cold_ms": 547.449125,
-          "hot_ms": 337.452,
-          "hot_std_ms": 14.599331,
-          "hot_iterations": 4,
-          "source_metrics": {
-            "bytes": 172571,
-            "lines": 6185,
-            "tokens": 63862
-          },
-          "peak_memory_bytes": 96318259,
-          "binary_size_bytes": 63664,
-          "runtime_ms": 25.987,
-          "runtime_std_ms": 4.995829
-        },
-        {
-          "name": "register_pressure@O0",
-          "iterations": 5,
-          "mean_ms": 302.788,
-          "std_ms": 60.773591,
-          "passes": {
-            "parse_cached": {
-              "mean_ms": 12.998
-            },
-            "merge_symbols": {
-              "mean_ms": 1.963
-            },
-            "parse": {
-              "mean_ms": 29.652
-            },
-            "astgen": {
-              "mean_ms": 1.03
-            },
-            "sema": {
-              "mean_ms": 9.432
-            },
-            "cfg_construction": {
-              "mean_ms": 1.115
-            },
-            "linker": {
-              "mean_ms": 66.631
-            },
-            "compile": {
-              "mean_ms": 187.513
-            }
-          },
-          "opt_level": "O0",
-          "cold_ms": 422.607458,
-          "hot_ms": 272.833,
-          "hot_std_ms": 11.417655,
-          "hot_iterations": 4,
-          "source_metrics": {
-            "bytes": 145803,
-            "lines": 6109,
-            "tokens": 46333
-          },
-          "peak_memory_bytes": 68511334,
-          "binary_size_bytes": 179568,
-          "runtime_ms": 21.854,
-          "runtime_std_ms": 1.370794
-        },
-        {
-          "name": "register_pressure@O3",
-          "iterations": 5,
-          "mean_ms": 294.056,
-          "std_ms": 64.754273,
-          "passes": {
-            "parse_cached": {
-              "mean_ms": 11.124
-            },
-            "merge_symbols": {
-              "mean_ms": 2.295
-            },
-            "parse": {
-              "mean_ms": 25.728
-            },
-            "astgen": {
-              "mean_ms": 1.13
-            },
-            "sema": {
-              "mean_ms": 9.835
-            },
-            "cfg_construction": {
-              "mean_ms": 0.818
-            },
-            "linker": {
-              "mean_ms": 50.853
-            },
-            "compile": {
-              "mean_ms": 200.142
-            }
-          },
-          "opt_level": "O3",
-          "cold_ms": 420.407584,
-          "hot_ms": 262.469,
-          "hot_std_ms": 15.890084,
-          "hot_iterations": 4,
-          "source_metrics": {
-            "bytes": 145803,
-            "lines": 6109,
-            "tokens": 46333
-          },
-          "peak_memory_bytes": 82332876,
-          "binary_size_bytes": 64208,
-          "runtime_ms": 25.886,
-          "runtime_std_ms": 1.684018
-        },
-        {
-          "name": "comptime_heavy@O0",
-          "iterations": 5,
-          "mean_ms": 160.558,
-          "std_ms": 54.188418,
-          "passes": {
-            "parse_cached": {
-              "mean_ms": 1.503
-            },
-            "merge_symbols": {
-              "mean_ms": 0.389
-            },
-            "parse": {
-              "mean_ms": 13.985
-            },
-            "astgen": {
-              "mean_ms": 0.213
-            },
-            "comptime": {
-              "mean_ms": 39.36
-            },
-            "sema": {
-              "mean_ms": 40.472
-            },
-            "cfg_construction": {
-              "mean_ms": 0.29
-            },
-            "linker": {
-              "mean_ms": 47.714
-            },
-            "compile": {
-              "mean_ms": 80.498
-            }
-          },
-          "opt_level": "O0",
-          "cold_ms": 265.867792,
-          "hot_ms": 134.231,
-          "hot_std_ms": 14.312237,
-          "hot_iterations": 4,
-          "source_metrics": {
-            "bytes": 13924,
-            "lines": 484,
-            "tokens": 3061
-          },
-          "peak_memory_bytes": 45776896,
-          "binary_size_bytes": 57984,
-          "runtime_ms": 41.471,
-          "runtime_std_ms": 5.804973
-        },
-        {
-          "name": "comptime_heavy@O3",
-          "iterations": 5,
-          "mean_ms": 352.217,
-          "std_ms": 90.057368,
-          "passes": {
-            "parse_cached": {
-              "mean_ms": 2.361
-            },
-            "merge_symbols": {
-              "mean_ms": 0.62
-            },
-            "parse": {
-              "mean_ms": 23.902
-            },
-            "astgen": {
-              "mean_ms": 0.282
-            },
-            "comptime": {
-              "mean_ms": 68.303
-            },
-            "sema": {
-              "mean_ms": 70.53
-            },
-            "cfg_construction": {
-              "mean_ms": 2.44
-            },
-            "linker": {
-              "mean_ms": 83.407
-            },
-            "compile": {
-              "mean_ms": 211.44
-            }
-          },
-          "opt_level": "O3",
-          "cold_ms": 530.602418,
-          "hot_ms": 307.621,
-          "hot_std_ms": 13.922915,
-          "hot_iterations": 4,
-          "source_metrics": {
-            "bytes": 13924,
-            "lines": 484,
-            "tokens": 3061
-          },
-          "peak_memory_bytes": 48899686,
-          "binary_size_bytes": 57984,
-          "runtime_ms": 39.572,
-          "runtime_std_ms": 6.031794
-        }
-      ],
-      "benchmark_reason": "scheduled",
-      "commit_range": [
-        "d326ebc5bb152628ad48d8c7bcbe95541251c659"
-      ]
-    },
-    {
-      "version": 2,
       "timestamp": "2026-10-30T23:10:42Z",
       "commit": "d326ebc5",
       "build_mode": "release",
@@ -75894,6 +75135,765 @@
           "binary_size_bytes": 57984,
           "runtime_ms": 34.979,
           "runtime_std_ms": 2.199927
+        }
+      ],
+      "benchmark_reason": "scheduled",
+      "commit_range": [
+        "d326ebc5bb152628ad48d8c7bcbe95541251c659"
+      ]
+    },
+    {
+      "version": 2,
+      "timestamp": "2026-12-04T23:07:04Z",
+      "commit": "d326ebc5",
+      "build_mode": "release",
+      "host": {
+        "os": "darwin",
+        "arch": "arm64"
+      },
+      "iterations": 5,
+      "benchmarks": [
+        {
+          "name": "many_functions@O0",
+          "iterations": 5,
+          "mean_ms": 737.385,
+          "std_ms": 568.581544,
+          "passes": {
+            "parse_cached": {
+              "mean_ms": 12.232
+            },
+            "merge_symbols": {
+              "mean_ms": 1.426
+            },
+            "parse": {
+              "mean_ms": 47.755
+            },
+            "astgen": {
+              "mean_ms": 1.66
+            },
+            "sema": {
+              "mean_ms": 17.497
+            },
+            "cfg_construction": {
+              "mean_ms": 1.751
+            },
+            "linker": {
+              "mean_ms": 219.967
+            },
+            "compile": {
+              "mean_ms": 449.095
+            }
+          },
+          "opt_level": "O0",
+          "cold_ms": 1862.5542950000001,
+          "hot_ms": 456.092,
+          "hot_std_ms": 92.084334,
+          "hot_iterations": 4,
+          "source_metrics": {
+            "bytes": 70112,
+            "lines": 2120,
+            "tokens": 25820
+          },
+          "peak_memory_bytes": 56996659,
+          "binary_size_bytes": 122720,
+          "runtime_ms": 58.098,
+          "runtime_std_ms": 11.836061
+        },
+        {
+          "name": "many_functions@O3",
+          "iterations": 5,
+          "mean_ms": 1136.609,
+          "std_ms": 92.017394,
+          "passes": {
+            "parse_cached": {
+              "mean_ms": 11.425
+            },
+            "merge_symbols": {
+              "mean_ms": 4.155
+            },
+            "parse": {
+              "mean_ms": 40.359
+            },
+            "astgen": {
+              "mean_ms": 1.395
+            },
+            "sema": {
+              "mean_ms": 12.973
+            },
+            "cfg_construction": {
+              "mean_ms": 2.277
+            },
+            "linker": {
+              "mean_ms": 159.606
+            },
+            "compile": {
+              "mean_ms": 914.799
+            }
+          },
+          "opt_level": "O3",
+          "cold_ms": 1197.2928330000002,
+          "hot_ms": 1121.439,
+          "hot_std_ms": 97.12489,
+          "hot_iterations": 4,
+          "source_metrics": {
+            "bytes": 70112,
+            "lines": 2120,
+            "tokens": 25820
+          },
+          "peak_memory_bytes": 96586956,
+          "binary_size_bytes": 88944,
+          "runtime_ms": 50.227,
+          "runtime_std_ms": 11.102918
+        },
+        {
+          "name": "deep_nesting@O0",
+          "iterations": 5,
+          "mean_ms": 442.453,
+          "std_ms": 207.221343,
+          "passes": {
+            "parse_cached": {
+              "mean_ms": 31.04
+            },
+            "merge_symbols": {
+              "mean_ms": 3.468
+            },
+            "parse": {
+              "mean_ms": 55.631
+            },
+            "astgen": {
+              "mean_ms": 1.446
+            },
+            "sema": {
+              "mean_ms": 13.899
+            },
+            "cfg_construction": {
+              "mean_ms": 1.964
+            },
+            "linker": {
+              "mean_ms": 95.174
+            },
+            "compile": {
+              "mean_ms": 250.952
+            }
+          },
+          "opt_level": "O0",
+          "cold_ms": 846.9510839999999,
+          "hot_ms": 341.329,
+          "hot_std_ms": 50.449726,
+          "hot_iterations": 4,
+          "source_metrics": {
+            "bytes": 882648,
+            "lines": 12198,
+            "tokens": 41208
+          },
+          "peak_memory_bytes": 63619072,
+          "binary_size_bytes": 160416,
+          "runtime_ms": 35.254,
+          "runtime_std_ms": 4.188172
+        },
+        {
+          "name": "deep_nesting@O3",
+          "iterations": 5,
+          "mean_ms": 893.79,
+          "std_ms": 431.332388,
+          "passes": {
+            "parse_cached": {
+              "mean_ms": 27.098
+            },
+            "merge_symbols": {
+              "mean_ms": 5.299
+            },
+            "parse": {
+              "mean_ms": 50.082
+            },
+            "astgen": {
+              "mean_ms": 1.922
+            },
+            "sema": {
+              "mean_ms": 13.866
+            },
+            "cfg_construction": {
+              "mean_ms": 7.551
+            },
+            "linker": {
+              "mean_ms": 155.922
+            },
+            "compile": {
+              "mean_ms": 643.143
+            }
+          },
+          "opt_level": "O3",
+          "cold_ms": 1733.9703769999999,
+          "hot_ms": 683.744,
+          "hot_std_ms": 109.383857,
+          "hot_iterations": 4,
+          "source_metrics": {
+            "bytes": 882648,
+            "lines": 12198,
+            "tokens": 41208
+          },
+          "peak_memory_bytes": 78836531,
+          "binary_size_bytes": 78160,
+          "runtime_ms": 61.03,
+          "runtime_std_ms": 4.03383
+        },
+        {
+          "name": "large_structs@O0",
+          "iterations": 5,
+          "mean_ms": 651.15,
+          "std_ms": 251.986526,
+          "passes": {
+            "parse_cached": {
+              "mean_ms": 38.18
+            },
+            "merge_symbols": {
+              "mean_ms": 4.369
+            },
+            "parse": {
+              "mean_ms": 69.556
+            },
+            "astgen": {
+              "mean_ms": 3.241
+            },
+            "sema": {
+              "mean_ms": 31.361
+            },
+            "cfg_construction": {
+              "mean_ms": 10.152
+            },
+            "linker": {
+              "mean_ms": 140.042
+            },
+            "compile": {
+              "mean_ms": 379.34
+            }
+          },
+          "opt_level": "O0",
+          "cold_ms": 1058.615001,
+          "hot_ms": 549.284,
+          "hot_std_ms": 165.79524,
+          "hot_iterations": 4,
+          "source_metrics": {
+            "bytes": 122938,
+            "lines": 2187,
+            "tokens": 55458
+          },
+          "peak_memory_bytes": 62059315,
+          "binary_size_bytes": 163808,
+          "runtime_ms": 36.947,
+          "runtime_std_ms": 5.608134
+        },
+        {
+          "name": "large_structs@O3",
+          "iterations": 5,
+          "mean_ms": 611.818,
+          "std_ms": 109.155042,
+          "passes": {
+            "parse_cached": {
+              "mean_ms": 13.571
+            },
+            "merge_symbols": {
+              "mean_ms": 4.071
+            },
+            "parse": {
+              "mean_ms": 35.987
+            },
+            "astgen": {
+              "mean_ms": 2.08
+            },
+            "sema": {
+              "mean_ms": 31.93
+            },
+            "cfg_construction": {
+              "mean_ms": 5.016
+            },
+            "linker": {
+              "mean_ms": 94.839
+            },
+            "compile": {
+              "mean_ms": 449.868
+            }
+          },
+          "opt_level": "O3",
+          "cold_ms": 787.990499,
+          "hot_ms": 567.775,
+          "hot_std_ms": 72.073661,
+          "hot_iterations": 4,
+          "source_metrics": {
+            "bytes": 122938,
+            "lines": 2187,
+            "tokens": 55458
+          },
+          "peak_memory_bytes": 92389376,
+          "binary_size_bytes": 80928,
+          "runtime_ms": 34.939,
+          "runtime_std_ms": 8.525023
+        },
+        {
+          "name": "arithmetic_heavy@O0",
+          "iterations": 5,
+          "mean_ms": 636.411,
+          "std_ms": 251.242176,
+          "passes": {
+            "parse_cached": {
+              "mean_ms": 24.198
+            },
+            "merge_symbols": {
+              "mean_ms": 7.655
+            },
+            "parse": {
+              "mean_ms": 51.203
+            },
+            "astgen": {
+              "mean_ms": 3.674
+            },
+            "sema": {
+              "mean_ms": 20.499
+            },
+            "cfg_construction": {
+              "mean_ms": 2.567
+            },
+            "linker": {
+              "mean_ms": 122.572
+            },
+            "compile": {
+              "mean_ms": 420.443
+            }
+          },
+          "opt_level": "O0",
+          "cold_ms": 1025.817124,
+          "hot_ms": 539.06,
+          "hot_std_ms": 177.529944,
+          "hot_iterations": 4,
+          "source_metrics": {
+            "bytes": 178615,
+            "lines": 5312,
+            "tokens": 65568
+          },
+          "peak_memory_bytes": 84515225,
+          "binary_size_bytes": 245984,
+          "runtime_ms": 46.479,
+          "runtime_std_ms": 8.201174
+        },
+        {
+          "name": "arithmetic_heavy@O3",
+          "iterations": 5,
+          "mean_ms": 1192.528,
+          "std_ms": 247.91033,
+          "passes": {
+            "parse_cached": {
+              "mean_ms": 23.027
+            },
+            "merge_symbols": {
+              "mean_ms": 8.67
+            },
+            "parse": {
+              "mean_ms": 51.584
+            },
+            "astgen": {
+              "mean_ms": 5.064
+            },
+            "sema": {
+              "mean_ms": 25.882
+            },
+            "cfg_construction": {
+              "mean_ms": 6.278
+            },
+            "linker": {
+              "mean_ms": 162.59
+            },
+            "compile": {
+              "mean_ms": 930.139
+            }
+          },
+          "opt_level": "O3",
+          "cold_ms": 1589.030418,
+          "hot_ms": 1093.403,
+          "hot_std_ms": 166.41855,
+          "hot_iterations": 4,
+          "source_metrics": {
+            "bytes": 178615,
+            "lines": 5312,
+            "tokens": 65568
+          },
+          "peak_memory_bytes": 101711872,
+          "binary_size_bytes": 98064,
+          "runtime_ms": 34.817,
+          "runtime_std_ms": 11.034134
+        },
+        {
+          "name": "control_flow@O0",
+          "iterations": 5,
+          "mean_ms": 400.658,
+          "std_ms": 133.326993,
+          "passes": {
+            "parse_cached": {
+              "mean_ms": 16.568
+            },
+            "merge_symbols": {
+              "mean_ms": 2.583
+            },
+            "parse": {
+              "mean_ms": 34.38
+            },
+            "astgen": {
+              "mean_ms": 0.96
+            },
+            "sema": {
+              "mean_ms": 14.969
+            },
+            "cfg_construction": {
+              "mean_ms": 2.185
+            },
+            "linker": {
+              "mean_ms": 84.724
+            },
+            "compile": {
+              "mean_ms": 256.266
+            }
+          },
+          "opt_level": "O0",
+          "cold_ms": 648.361501,
+          "hot_ms": 338.733,
+          "hot_std_ms": 55.192156,
+          "hot_iterations": 4,
+          "source_metrics": {
+            "bytes": 201693,
+            "lines": 10678,
+            "tokens": 47108
+          },
+          "peak_memory_bytes": 68403200,
+          "binary_size_bytes": 253472,
+          "runtime_ms": 26.135,
+          "runtime_std_ms": 4.196981
+        },
+        {
+          "name": "control_flow@O3",
+          "iterations": 5,
+          "mean_ms": 1656.915,
+          "std_ms": 148.349695,
+          "passes": {
+            "parse_cached": {
+              "mean_ms": 19.543
+            },
+            "merge_symbols": {
+              "mean_ms": 3.729
+            },
+            "parse": {
+              "mean_ms": 49.15
+            },
+            "astgen": {
+              "mean_ms": 2.934
+            },
+            "sema": {
+              "mean_ms": 23.128
+            },
+            "cfg_construction": {
+              "mean_ms": 3.508
+            },
+            "linker": {
+              "mean_ms": 120.061
+            },
+            "compile": {
+              "mean_ms": 1453.366
+            }
+          },
+          "opt_level": "O3",
+          "cold_ms": 1802.809502,
+          "hot_ms": 1620.441,
+          "hot_std_ms": 144.422834,
+          "hot_iterations": 4,
+          "source_metrics": {
+            "bytes": 201693,
+            "lines": 10678,
+            "tokens": 47108
+          },
+          "peak_memory_bytes": 104067891,
+          "binary_size_bytes": 121792,
+          "runtime_ms": 45.47,
+          "runtime_std_ms": 11.886595
+        },
+        {
+          "name": "array_heavy@O0",
+          "iterations": 5,
+          "mean_ms": 688.247,
+          "std_ms": 302.449294,
+          "passes": {
+            "parse_cached": {
+              "mean_ms": 34.519
+            },
+            "merge_symbols": {
+              "mean_ms": 5.485
+            },
+            "parse": {
+              "mean_ms": 62.647
+            },
+            "astgen": {
+              "mean_ms": 2.375
+            },
+            "sema": {
+              "mean_ms": 24.595
+            },
+            "cfg_construction": {
+              "mean_ms": 2.149
+            },
+            "linker": {
+              "mean_ms": 103.978
+            },
+            "compile": {
+              "mean_ms": 472.175
+            }
+          },
+          "opt_level": "O0",
+          "cold_ms": 1290.7807070000001,
+          "hot_ms": 537.614,
+          "hot_std_ms": 29.875354,
+          "hot_iterations": 4,
+          "source_metrics": {
+            "bytes": 172571,
+            "lines": 6185,
+            "tokens": 63862
+          },
+          "peak_memory_bytes": 84430028,
+          "binary_size_bytes": 359584,
+          "runtime_ms": 40.218,
+          "runtime_std_ms": 6.407566
+        },
+        {
+          "name": "array_heavy@O3",
+          "iterations": 5,
+          "mean_ms": 589.631,
+          "std_ms": 188.37758,
+          "passes": {
+            "parse_cached": {
+              "mean_ms": 19.444
+            },
+            "merge_symbols": {
+              "mean_ms": 2.742
+            },
+            "parse": {
+              "mean_ms": 43.18
+            },
+            "astgen": {
+              "mean_ms": 2.293
+            },
+            "sema": {
+              "mean_ms": 13.123
+            },
+            "cfg_construction": {
+              "mean_ms": 1.525
+            },
+            "linker": {
+              "mean_ms": 91.925
+            },
+            "compile": {
+              "mean_ms": 425.898
+            }
+          },
+          "opt_level": "O3",
+          "cold_ms": 959.261042,
+          "hot_ms": 497.224,
+          "hot_std_ms": 40.768146,
+          "hot_iterations": 4,
+          "source_metrics": {
+            "bytes": 172571,
+            "lines": 6185,
+            "tokens": 63862
+          },
+          "peak_memory_bytes": 96665600,
+          "binary_size_bytes": 63664,
+          "runtime_ms": 33.564,
+          "runtime_std_ms": 2.162714
+        },
+        {
+          "name": "register_pressure@O0",
+          "iterations": 5,
+          "mean_ms": 371.966,
+          "std_ms": 104.709331,
+          "passes": {
+            "parse_cached": {
+              "mean_ms": 14.445
+            },
+            "merge_symbols": {
+              "mean_ms": 2.253
+            },
+            "parse": {
+              "mean_ms": 33.134
+            },
+            "astgen": {
+              "mean_ms": 1.432
+            },
+            "sema": {
+              "mean_ms": 13.312
+            },
+            "cfg_construction": {
+              "mean_ms": 3.549
+            },
+            "linker": {
+              "mean_ms": 79.273
+            },
+            "compile": {
+              "mean_ms": 235.217
+            }
+          },
+          "opt_level": "O0",
+          "cold_ms": 577.673416,
+          "hot_ms": 320.539,
+          "hot_std_ms": 21.942492,
+          "hot_iterations": 4,
+          "source_metrics": {
+            "bytes": 145803,
+            "lines": 6109,
+            "tokens": 46333
+          },
+          "peak_memory_bytes": 68645683,
+          "binary_size_bytes": 179568,
+          "runtime_ms": 37.938,
+          "runtime_std_ms": 6.626382
+        },
+        {
+          "name": "register_pressure@O3",
+          "iterations": 5,
+          "mean_ms": 443.491,
+          "std_ms": 96.559737,
+          "passes": {
+            "parse_cached": {
+              "mean_ms": 17.171
+            },
+            "merge_symbols": {
+              "mean_ms": 2.786
+            },
+            "parse": {
+              "mean_ms": 38.184
+            },
+            "astgen": {
+              "mean_ms": 1.649
+            },
+            "sema": {
+              "mean_ms": 10.545
+            },
+            "cfg_construction": {
+              "mean_ms": 1.912
+            },
+            "linker": {
+              "mean_ms": 83.869
+            },
+            "compile": {
+              "mean_ms": 295.811
+            }
+          },
+          "opt_level": "O3",
+          "cold_ms": 603.766626,
+          "hot_ms": 403.422,
+          "hot_std_ms": 60.226288,
+          "hot_iterations": 4,
+          "source_metrics": {
+            "bytes": 145803,
+            "lines": 6109,
+            "tokens": 46333
+          },
+          "peak_memory_bytes": 82454118,
+          "binary_size_bytes": 64208,
+          "runtime_ms": 39.003,
+          "runtime_std_ms": 7.695217
+        },
+        {
+          "name": "comptime_heavy@O0",
+          "iterations": 5,
+          "mean_ms": 263.886,
+          "std_ms": 84.645965,
+          "passes": {
+            "parse_cached": {
+              "mean_ms": 1.401
+            },
+            "merge_symbols": {
+              "mean_ms": 0.543
+            },
+            "parse": {
+              "mean_ms": 20.521
+            },
+            "astgen": {
+              "mean_ms": 0.414
+            },
+            "comptime": {
+              "mean_ms": 52.179
+            },
+            "sema": {
+              "mean_ms": 53.744
+            },
+            "cfg_construction": {
+              "mean_ms": 0.361
+            },
+            "linker": {
+              "mean_ms": 84.484
+            },
+            "compile": {
+              "mean_ms": 134.978
+            }
+          },
+          "opt_level": "O0",
+          "cold_ms": 387.078747,
+          "hot_ms": 233.087,
+          "hot_std_ms": 64.91179,
+          "hot_iterations": 4,
+          "source_metrics": {
+            "bytes": 13924,
+            "lines": 484,
+            "tokens": 3061
+          },
+          "peak_memory_bytes": 46219264,
+          "binary_size_bytes": 57984,
+          "runtime_ms": 39.783,
+          "runtime_std_ms": 6.597335
+        },
+        {
+          "name": "comptime_heavy@O3",
+          "iterations": 5,
+          "mean_ms": 462.301,
+          "std_ms": 239.618698,
+          "passes": {
+            "parse_cached": {
+              "mean_ms": 4.803
+            },
+            "merge_symbols": {
+              "mean_ms": 0.788
+            },
+            "parse": {
+              "mean_ms": 28.348
+            },
+            "astgen": {
+              "mean_ms": 0.295
+            },
+            "comptime": {
+              "mean_ms": 71.209
+            },
+            "sema": {
+              "mean_ms": 75.242
+            },
+            "cfg_construction": {
+              "mean_ms": 0.366
+            },
+            "linker": {
+              "mean_ms": 120.05
+            },
+            "compile": {
+              "mean_ms": 278.361
+            }
+          },
+          "opt_level": "O3",
+          "cold_ms": 923.467375,
+          "hot_ms": 347.009,
+          "hot_std_ms": 72.874453,
+          "hot_iterations": 4,
+          "source_metrics": {
+            "bytes": 13924,
+            "lines": 484,
+            "tokens": 3061
+          },
+          "peak_memory_bytes": 49273241,
+          "binary_size_bytes": 57984,
+          "runtime_ms": 43.739,
+          "runtime_std_ms": 6.398257
         }
       ],
       "benchmark_reason": "scheduled",
